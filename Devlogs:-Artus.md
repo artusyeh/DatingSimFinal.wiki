@@ -8,11 +8,11 @@ I also spent time improving the text system within Unity. The typewriter-style t
 
 Finally, I implemented background music and several key sound effects to enhance the overall atmosphere of the game. With audio, animation, and dialogue systems coming together, the core foundation of the project is starting to feel more cohesive and interactive.
 
-## **Pair coding:**
+## **Pair Programming:**
 
 <img width="470" height="571" alt="image" src="https://github.com/user-attachments/assets/6025071d-8c5e-4ff3-8b5d-4673478fa9a5" />
 
-## **Concept art:**
+## **Concept Art:**
 
 <img width="548" height="766" alt="image" src="https://github.com/user-attachments/assets/1ff90fd9-cf37-4240-bfbd-a27d2ee5d3e2" />
 <img width="759" height="771" alt="image" src="https://github.com/user-attachments/assets/047306dc-a857-4e15-8d6e-eb7b6958a602" />
