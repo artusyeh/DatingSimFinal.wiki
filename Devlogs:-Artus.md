@@ -1,6 +1,6 @@
 # **Milestone 1:**
 
-This week, I made solid progress across several key parts of the project, focusing especially on dialogue, character art, and cutscene animation. I expanded and refined the JSON-based dialogue structure, ensuring that branching choices load correctly and flow naturally within the game. This also included organizing the dialogue nodes more cleanly so future writing and implementation will be smoother.
+This week, I made solid progress across several key parts of the project, focusing especially on dialogue, character art, and cutscene animation. I expanded and refined the basic JSON-based dialogue structure, ensuring that branching choices load correctly and flow naturally within the game. This also included organizing the dialogue nodes more cleanly so future writing and implementation will be smoother.
 
 On the art side, I created modular character sprite parts, splitting the character into separate layers such as eyes, mouth, hair, and body. These parts were then imported into DaVinci Resolve, where I began building animated cutscenes. By individually animating each layer, I was able to create more expressive character motion and dynamic scene transitions.
 
