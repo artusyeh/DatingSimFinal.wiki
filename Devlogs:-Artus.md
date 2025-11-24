@@ -1,8 +1,8 @@
 # **Milestone 1:**
 
-This week, I made progress across several core areas of the project, especially with the dialogue system, character art, and cutscene animations. I expanded and refined the JSON-based dialogue structure and walked my partner through how to modify it, ensuring that branching choices load correctly and flow naturally during gameplay. I also reorganized the dialogue nodes to make future writing and implementation cleaner and more efficient.
+This week I made progress across several core areas of the project, especially with the dialogue system, character art, and cutscene animations. I expanded and refined the JSON-based dialogue structure and walked my partner through how to modify it, ensuring that branching choices load correctly during gameplay. I also organized the dialogue nodes to make future writing and implementation cleaner and more efficient.
 
-On the art side, I created modular character sprite parts, splitting the character into separate layers such as eyes, mouth, hair, and body. These parts were then imported into DaVinci Resolve, where I began building animated cutscenes. By individually animating each layer, I was able to create more expressive character motion and dynamic scene transitions.
+On the art side, I created modular character sprite parts by splitting the character into separate layers such as eyes, mouth, hair, and body. I imported these components into DaVinci Resolve and began building animated cutscenes, individually animating each layer to achieve more expressive character movement and dynamic scene transitions. I also 3D-modeled a classroom environment to efficiently capture specific angles and use them as accurate references for drawing.
 
 I also spent time improving the dialogue system. The typewriter-style text effect now plays smoothly, accompanied by typing sound effects for added polish. In addition, I integrated button-click sound effects to make dialogue choices feel more responsive.
 
