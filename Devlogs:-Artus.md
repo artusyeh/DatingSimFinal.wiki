@@ -1,10 +1,10 @@
 # **Milestone 1:**
 
-This week, I made solid progress across several key parts of the project, focusing especially on dialogue, character art, and cutscene animation. I expanded and refined the basic JSON-based dialogue structure, ensuring that branching choices load correctly and flow naturally within the game. This also included organizing the dialogue nodes more cleanly so future writing and implementation will be smoother.
+This week, I made solid progress across several key parts of the project, focusing especially on dialogue, character art, and cutscene animation. I expanded and refined the basic JSON-based dialogue structure, ensuring that branching choices load correctly and flow naturally within the game. This also included organizing the dialogue nodes more cleanly so future writing and implementation will be easier.
 
 On the art side, I created modular character sprite parts, splitting the character into separate layers such as eyes, mouth, hair, and body. These parts were then imported into DaVinci Resolve, where I began building animated cutscenes. By individually animating each layer, I was able to create more expressive character motion and dynamic scene transitions.
 
-I also spent time improving the text system within Unity. The typewriter-style text effect now plays smoothly, accompanied by randomized typing sound effects for added polish. In addition, I integrated button-click sound effects to make dialogue choices feel more responsive.
+I also spent time improving the dialogue system. The typewriter-style text effect now plays smoothly, accompanied by typing sound effects for added polish. In addition, I integrated button-click sound effects to make dialogue choices feel more responsive.
 
 Finally, I implemented background music and several key sound effects to enhance the overall atmosphere of the game. With audio, animation, and dialogue systems coming together, the core foundation of the project is starting to feel more cohesive and interactive.
 
