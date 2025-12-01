@@ -4,3 +4,7 @@ This week, the project advanced significantly functionally and visually. The tim
 <img width="1629" height="901" alt="image" src="https://github.com/user-attachments/assets/5c39173f-23c2-4940-a9ea-ec8db0f4fe7c" />
 <img width="477" height="640" alt="image" src="https://github.com/user-attachments/assets/202e2748-2759-457a-b9d8-c0fb9ef70ad1" />
 [DESIGN DOC/FOLDER](https://drive.google.com/drive/folders/1UrXU95zWvUtXHomlyvOYDGCuuP-0HALA)
+
+# **Milestone 2:**
+
+
