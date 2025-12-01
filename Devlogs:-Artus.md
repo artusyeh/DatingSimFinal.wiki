@@ -19,10 +19,13 @@ Finally, I implemented background music and several key sound effects to enhance
 
 # **Milestone 2:**
 
-This week, I made progress on the visuals and the narrative system. On the narrative side, I updated the dialogue manager and expanded our JSON structure by adding new expression nodes, which allowed the character sprites to now swap between multiple expressions. I also had to illustrate each individual sprite (Sad, Happy, Neutral etc.) These expressions trigger automatically based on the node type, to make conversations feel more alive. The storyline itself is getting increasingly complex, and although the full narrative is still being refined, I did finalize the script for the intro scene.
+This week, I made progress on the visuals and the narrative system. On the narrative side, I updated the dialogue manager and expanded our JSON structure by adding new expression nodes, which allowed the character sprites to now swap between multiple expressions. I also had to illustrate each individual sprite (Sad, Happy, Neutral etc.) These expressions trigger automatically based on the node type, to make conversations feel more alive. The storyline itself is getting increasingly complex, so we had to re-scope. The full narrative is still being refined, and I finalized the script for the intro scene.
 
 On the art side, the background illustration and the fully illustrated one framers are still under development, but the core UI elements are now in their final stages. Only minor polish passes remain, and overall the interface is clean.
 
 We also addressed some key playtest feedback. It was mentioned that it wasn’t obvious enough when they made the wrong choice, so Jeremiah is currently implementing the “juice” to clarify that moment. He’s adding a screenshake effect whenever the player selects an incorrect option, and he also updated the ticking SFX to play continuously until the correct choice is made. These changes already make the feedback loop feel much clearer.
  
+## **Sprite Art:**
+
+<img width="1048" height="632" alt="image" src="https://github.com/user-attachments/assets/1d5f7c7c-04a8-4c0d-bbe1-5f39aa1ee569" />
 
