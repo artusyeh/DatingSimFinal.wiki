@@ -29,7 +29,7 @@ We also addressed some key playtest feedback. It was mentioned that it wasn’t 
 
 <img width="1048" height="632" alt="image" src="https://github.com/user-attachments/assets/1d5f7c7c-04a8-4c0d-bbe1-5f39aa1ee569" />
 
-# **Milestone 2:**
+# **Milestone 3:**
 
 Hello I am currently writing this devlog at exactly 2:43 AM. This week, I’ve made significant changes to the game. I expanded and refined the JSON dialogue structure yet again. One of the more important updates is the addition of ending nodes to each branch, ensuring every path leads to the correct scene inside the game. I also added additional screen-shake nodes to make the game feel livelier (the MC can actually react to Aiko now!!) and included zoom nodes to trigger cinematic zooms.
 
@@ -38,5 +38,8 @@ I also decided to make the gameplay more annoying for players because apparently
 I also illustrated and animated a steamy hot hallway scene where you get uncomfortably close to Aiko, and I finished writing the full dialogue sequence for the hallway scenes. Additional expression sprites were added as well. Unfortunately, I only just realized I couldn’t stick to a single art style, so now there are two completely different art styles in the game.
 
 I’ve also modified the DialogueManager so that it can now hide specific objects in the game to make specific scenes more cinematic. You will see what I mean.
+
+<img width="1009" height="568" alt="woa" src="https://github.com/user-attachments/assets/f8a4b6cd-670b-4487-b198-488880e0a967" />
+
 
 
