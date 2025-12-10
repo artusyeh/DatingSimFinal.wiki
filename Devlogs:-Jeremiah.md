@@ -31,3 +31,6 @@ For polishing, I added new heart and heartbreak sprites and took off the pngs th
 Another last-second addition this week was working on the title screen/main menu of the game. It’s currently in a beta phase, but the basic layout is functioning, and I have visions on some other small additions I want to add to make the menu feel crisp/interactive, if thats the right word. I want to maybe make it to where the character's eyes follow your mouse cursor, which I think will be pretty cool to implement if it looks good enough when testing it. 
 
 I'm still also playing around with the timer mechanic and ending scenes because I find sometimes that the dialogue for the bad branches will finish before the timer is done, and you're kinda just sitting there waiting for it to end, so I was playing around with it instantly ending after the bad dialogue branch finishes playing.
+
+<img width="261" height="346" alt="image" src="https://github.com/user-attachments/assets/5df9e13f-f729-453f-920e-0ac6df15a6f8" />
+
