@@ -19,3 +19,14 @@ I also added some chill BGM for the game, which I felt went with the overall the
 Overall, I’m really happy with the things I made this week. My main goals were to enhance player feedback and make the core interactions feel more dynamic. We're still working on the second scene's narrative/story, so we have yet to implement that in, but by next week, we hope to get that scene up and running, along with some more visual and game polish. For rescoping, we thought we could get ahead on our narrative by this week, but overestimated how hard it is doing the narrative lol, so we pushed some of our deadlines for later milestones for the narrative to be written and implemented.
 
 <img width="262" height="349" alt="image" src="https://github.com/user-attachments/assets/024ae22c-3b01-4b65-8c5a-b536824d7a6e" />
+
+
+# **Milestone 3:**
+One of the biggest updates this week was implementing a subtle zoom-in effect that triggers when choosing a specific wrong dialogue branch. This zoom adds a strong sense of tension and will also serve as the base for a jumpscare feature we plan to develop next week. The goal is to make wrong decisions feel more intense and suspenseful to reinforce the game's horror tone.
+
+I also worked on fixing the scene transitions between the video/cutscenes and the regular scenes because I had scripted it so it transitioned only on videos, so I had to fix it and write a script that transitions with non-video scenes as well.
+
+For polishing, I added new heart and heartbreak sprites and took off the pngs that were previous placeholders for the sprites. I also designed a different dialogue box for Aiko to clearly differentiate her speaking from the player's speaking. This is to give more clarity on who is speaking, and it doesn't get confusing.
+
+Another last-second addition this week was working on the title screen/main menu of the game. It’s currently in a beta phase, but the basic layout is functioning, and I have visions on some other small additions I want to add to make the menu feel crisp/interactive, if thats the right word. I want to maybe make it to where the character's eyes follow your mouse cursor, which I think will be pretty cool to implement if it looks good enough when testing it. 
+
