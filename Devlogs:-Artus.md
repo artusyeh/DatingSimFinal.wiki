@@ -35,9 +35,7 @@ Hello I am currently writing this devlog at exactly 2:43 AM. This week, I’ve m
 
 I also decided to make the gameplay more annoying for players because I felt evil tonight. So I added custom delay nodes to certain choices to bait impatient players into picking the wrong dialogue option!! For example, if I set "delay": 30, the correct choice takes a full 30 seconds to appear. Yes I want everyone to suffer. And also the wrong choices can be delayed too so don't think you can just play it safe!!!!
 
-I also illustrated and animated a steamy hot hallway scene where you get uncomfortably close to Aiko, and I finished writing the full dialogue sequence for the hallway scenes. Additional expression sprites were added as well. Unfortunately, I only just realized I couldn’t stick to a single art style, so now there are two completely different art styles in the game.
-
-I’ve also modified the DialogueManager so that it can now hide specific objects in the game to make specific scenes more cinematic. You will see what I mean.
+I also illustrated and animated a steamy hot hallway scene where you get uncomfortably close to Aiko, and I finished writing the full dialogue sequence for the hallway scenes. Additional expression sprites were added as well. I’ve also modified the DialogueManager so that it can now hide specific objects in the game to make specific scenes more cinematic. You will see what I mean.
 
 Also..... TRIGGER WARNING. Loud noises. The game might not be suitable for those who are easily triggered..... So prepare yourself..................... Jeremiah's devlog said there is gonna be jumpscares????? I have no idea what this guy is talking aboutttt
 
