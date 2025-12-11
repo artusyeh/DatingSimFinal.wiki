@@ -39,7 +39,7 @@ I also illustrated and animated a steamy hot hallway scene where you get uncomfo
 
 I’ve also modified the DialogueManager so that it can now hide specific objects in the game to make specific scenes more cinematic. You will see what I mean.
 
-Also..... TRIGGER WARNING. Loud noises. The game might not suitable for individuals for those who are easily triggered..... So prepare yourself..................... Jeremiah's devlog said there is gonna be jumpscares????? I have no idea what this guy is talking aboutttt
+Also..... TRIGGER WARNING. Loud noises. The game might not be suitable for individuals for those who are easily triggered..... So prepare yourself..................... Jeremiah's devlog said there is gonna be jumpscares????? I have no idea what this guy is talking aboutttt
 
 ## **Cutscene:**
 <img width="1009" height="568" alt="woa" src="https://github.com/user-attachments/assets/f8a4b6cd-670b-4487-b198-488880e0a967" />
