@@ -33,7 +33,7 @@ We also addressed some key playtest feedback. It was mentioned that it wasn’t 
 
 Hello I am currently writing this devlog at exactly 2:43 AM. This week, I’ve made significant changes to the game. I expanded and refined the JSON dialogue structure yet again. One of the more important updates is the addition of ending nodes to each branch, ensuring every path leads to the correct scene inside the game. I also added additional screen-shake nodes to make the game feel livelier (the MC can actually react to Aiko now!!) and included zoom nodes to trigger cinematic zooms.
 
-I also decided to make the gameplay more annoying for players because I felt evil tonight. So I added custom delay nodes to certain choices to bait impatient players into picking the wrong dialogue option!! For example, if I set "delay": 30, the correct choice takes a full 30 seconds to appear. Yes I want everyone to suffer.
+I also decided to make the gameplay more annoying for players because I felt evil tonight. So I added custom delay nodes to certain choices to bait impatient players into picking the wrong dialogue option!! For example, if I set "delay": 30, the correct choice takes a full 30 seconds to appear. Yes I want everyone to suffer. And also the wrong choices can be delayed too so don't think you can just play it safe!!!!
 
 I also illustrated and animated a steamy hot hallway scene where you get uncomfortably close to Aiko, and I finished writing the full dialogue sequence for the hallway scenes. Additional expression sprites were added as well. Unfortunately, I only just realized I couldn’t stick to a single art style, so now there are two completely different art styles in the game.
 
