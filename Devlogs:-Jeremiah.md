@@ -34,3 +34,10 @@ I'm still also playing around with the timer mechanic and ending scenes because 
 
 <img width="261" height="346" alt="image" src="https://github.com/user-attachments/assets/5df9e13f-f729-453f-920e-0ac6df15a6f8" />
 
+
+# **Milestone Final:**
+For the final version of the project, I focused on writing the narrative and refining small details throughout the game, including sound design and adding a warning screen. By working on the narrative, I wanted the confession scene to feel like the characters had closure, and it felt like the vibe of all the other scenes throughout the game.
+
+I also added final touches, such as changing the background music for different scenes and adjusting the pitch in one scene to create a more eerie, horror-type of vibe. Additionally, I experimented with post-processing effects for the warning screen, using noise to create a static effect. To further enhance the horror-like feeling, I gave the text a glitch jump-like effect, along with a glitch sound effect, to match that unsettling tone.
+
+Overall,  I’m happy with how the game came together and how these small details helped reinforce the atmosphere of the experience for the game.
