@@ -42,5 +42,5 @@ I also added final touches, such as changing the background music for different 
 
 Overall,  I’m happy with how the game came together and how these small details helped reinforce the atmosphere of the experience for the game.
 
-<img width="1523" height="820" alt="image" src="https://github.com/user-attachments/assets/8f27a589-9368-4492-821e-8e612423148e" />
+
 
