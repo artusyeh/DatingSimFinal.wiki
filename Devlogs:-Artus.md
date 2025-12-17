@@ -42,7 +42,7 @@ Also..... TRIGGER WARNING. Loud noises. The game might not be suitable for those
 ## **Cutscene:**
 <img width="1009" height="568" alt="woa" src="https://github.com/user-attachments/assets/f8a4b6cd-670b-4487-b198-488880e0a967" />
 
-# **Milestone 3:**
+# **Final Milestone:**
 Rewrote narrative. Finalized script and created final JSON file for the 3rd scene. Placed expression and all other nodes at their correct lines. Also made the game replayable now. Definitely wish I had more time on the horror elements and the diving deeper into the game's lore, getting voice actors and such. Wish I had more time to make more animations, but given the time we had, I'm really proud of what we've cooked up.
 
 
